@@ -71,6 +71,7 @@ Collect performance data from real users visiting your page. Be mindful of the a
 - [Perfume.js](https://zizzamia.github.io/perfume/) - Open Source Library to collect Field Data.
 - [Web Vitals](https://github.com/GoogleChrome/web-vitals) - Open Source Library to collect Field Data.
 - [Vercel Analytics](https://vercel.com/docs/analytics) - Real User Monitoring based on Web Vitals.
+- [Field Data vs Lab Data](https://vuetelemetry.com/articles/field-data-vs-lab-data) - Why Lighthouse can score 100 while Search Console and CrUX report failing Core Web Vitals.
 
 ### Critical rendering path
 
